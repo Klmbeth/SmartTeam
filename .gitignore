@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environnement virtuel
+venv/
+Projet_IA_env/
+env/
+
+# Django
+db.sqlite3
+media/
+
+# IDE
+.idea/
+.vscode/
+.anaconda/

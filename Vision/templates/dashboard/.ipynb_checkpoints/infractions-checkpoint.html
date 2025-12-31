@@ -1,0 +1,18 @@
+{% extends 'dashboard/base.html' %}
+{% block content %}
+<h4>Infractions détectées</h4>
+<table class="table">
+<tr>
+<th>Preuve</th><th>Étudiant</th><th>Classe</th><th>Date</th><th>Niveau</th>
+</tr>
+{% for i in infractions %}
+<tr>
+<td><img src="{{ i.preuvephoto.url }}" width="80"></td>
+<td>{{ i.etudiant }}</td>
+<td>{{ i.classe.nomclass }}</td>
+<td>{{ i.date }}</td>
+<td>{{ i.niveau }}</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% extends 'dashboard/base.html' %}
+{% block content %}
+<h4>Statistiques</h4>
+
+
+<canvas id="detectionsJour"></canvas>
+<hr>
+<canvas id="classesJour"></canvas>
+
+
+<script>
+new Chart(document.getElementById('detectionsJour'), {
+type: 'line',
+data: {{ data_detections|safe }}
+});
+
+
+new Chart(document.getElementById('classesJour'), {
+type: 'line',
+data: {{ data_classes|safe }}
+});
+</script>
+{% endblock %}
